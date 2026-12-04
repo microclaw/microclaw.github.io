@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmicroclaw_site=self.webpackChunkmicroclaw_site||[]).push([["1668"],{86569(e,r,s){s.r(r),s.d(r,{default:()=>n});var c=s(74848);s(96540);var a=s(34164),t=s(34308),u=s(88287),i=s(22831),l=s(31160);function n(e){return(0,c.jsx)(t.e3,{className:(0,a.A)(u.G.wrapper.docsPages),children:(0,c.jsx)(l.A,{children:(0,i.v)(e.route.routes)})})}}}]);

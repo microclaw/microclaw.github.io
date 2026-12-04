@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmicroclaw_site=self.webpackChunkmicroclaw_site||[]).push([["497"],{13192(e,c,r){r.d(c,{createArchitectureServices:()=>s.S});var s=r(84549);r(80184)}}]);
